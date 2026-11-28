@@ -2,7 +2,7 @@
   "theme": {
     "version": "3.36.1",
     "package": "update/izeltlab-theme.zip",
-    "sha256": "8ea4ee51727d72b4f09bea61582a503acd69a1c24dd8a40af0e9ab5a987deb09",
+    "sha256": "ac42df16a3d245aa441fb9b37ad3e20b3b759ad09f9bf23cccc86c3707e578c9",
     "backup": {
       "version": "3.36.0",
       "package": "backup/izeltlab-theme.zip",
