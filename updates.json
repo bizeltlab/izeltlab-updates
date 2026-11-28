@@ -1,22 +1,22 @@
 {
   "theme": {
-    "version": "3.35.0",
+    "version": "3.36.0",
     "package": "update/izeltlab-theme.zip",
-    "sha256": "fcac7bd64768043e1cfaf677fdc329c097adac0ee70142dabbe89971f49217ef",
+    "sha256": "cba8a4eb45f0ec491a6f2bb0c66fa880cc315c74d67d517a53c5f9231a28ecfe",
     "backup": {
-      "version": "3.34.0",
+      "version": "3.35.0",
       "package": "backup/izeltlab-theme.zip",
-      "sha256": "4a4b9f07d62c0dc8f035ee01cb5cb95909152b84259fd73263169c981d4d1580"
+      "sha256": "fcac7bd64768043e1cfaf677fdc329c097adac0ee70142dabbe89971f49217ef"
     }
   },
   "codex": {
-    "version": "2.21.0",
+    "version": "2.22.0",
     "package": "update/codex.zip",
-    "sha256": "264dcbdf4cffe13fd5f5bb11d6153cdaf4b915271ce17cd29b79758ab8fac8d6",
+    "sha256": "2d5b3fb762f860791741000bcd21280f16e9cf296e60afaac9db0afb38c9faef",
     "backup": {
-      "version": "2.20.0",
+      "version": "2.21.0",
       "package": "backup/codex.zip",
-      "sha256": "224706d371bc278a04f7a7bab335afb97ce13d2f8d2f6a81d2a49691690f0e6c"
+      "sha256": "264dcbdf4cffe13fd5f5bb11d6153cdaf4b915271ce17cd29b79758ab8fac8d6"
     }
   },
   "bolt": {
