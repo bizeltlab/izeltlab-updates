@@ -20,13 +20,13 @@
     }
   },
   "bolt": {
-    "version": "1.24.0",
+    "version": "1.24.1",
     "package": "update/izeltlab-bolt.zip",
-    "sha256": "5debb6401a9795e82cad65ba2876bdeb9cc6dc1f34acbb7c890da14150468eb4",
+    "sha256": "548a3d0976262c999310c40973f213defbb7d86274d3be0c65eef7ad83bb2d52",
     "backup": {
-      "version": "1.23.0",
+      "version": "1.24.0",
       "package": "backup/izeltlab-bolt.zip",
-      "sha256": "8da842d7f3b592effb028c9cb8b9104ddd42024d951c32a35d5cf7573a57d6c6"
+      "sha256": "5debb6401a9795e82cad65ba2876bdeb9cc6dc1f34acbb7c890da14150468eb4"
     }
   }
 }
