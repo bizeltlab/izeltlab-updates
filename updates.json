@@ -1,8 +1,8 @@
 {
  "theme": {
-  "version": "3.42.12",
+  "version": "3.42.13",
   "package": "update/izeltlab-theme.zip",
-  "sha256": "ca93f01a83978c6fb50047214eaf210ccc548c64dc002c1ecfb5c883271c7a4c",
+  "sha256": "9edcc53d70465837cb034a04a5f59842c50af60e39236aea4531cb184c21e550",
   "backup": {
    "version": "3.42.11",
    "package": "backup/izeltlab-theme.zip",
