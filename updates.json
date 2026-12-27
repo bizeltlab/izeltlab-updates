@@ -10,13 +10,13 @@
     }
   },
   "codex": {
-    "version": "2.39.0",
+    "version": "2.40.0",
     "package": "update/codex.zip",
-    "sha256": "295e173c637ae49337907bb59345a71a15718de1a23f1960b58240fefa0e9832",
+    "sha256": "fe297e3d05f0438a10c8ce97471d599b7889eb6751f7b2f1acb84618e69a993f",
     "backup": {
-      "version": "2.38.0",
+      "version": "2.39.0",
       "package": "backup/codex.zip",
-      "sha256": "de90eeafc3ef93078775cce9c5f0495787b7f40a4c2f6d8c7f2118b2650b499e"
+      "sha256": "295e173c637ae49337907bb59345a71a15718de1a23f1960b58240fefa0e9832"
     }
   },
   "bolt": {
