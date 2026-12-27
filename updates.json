@@ -1,12 +1,12 @@
 {
   "theme": {
-    "version": "3.89.0",
+    "version": "3.90.0",
     "package": "update/izeltlab-theme.zip",
-    "sha256": "76bfc41480e867565c5b63f26c117e5d5a8401cefcf589aec4fdd37599632ce6",
+    "sha256": "a97c7214980ec2605dc03677c53d746d7085eaf8fb61b39226b4ccbed02a2be9",
     "backup": {
-      "version": "3.88.1",
+      "version": "3.89.0",
       "package": "backup/izeltlab-theme.zip",
-      "sha256": "764bc343e84484be799126a2503bbac406e00372bae2c46dcb0cb4bd907e7a39"
+      "sha256": "76bfc41480e867565c5b63f26c117e5d5a8401cefcf589aec4fdd37599632ce6"
     }
   },
   "codex": {
