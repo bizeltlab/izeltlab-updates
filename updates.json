@@ -10,9 +10,9 @@
     }
   },
   "codex": {
-    "version": "2.52.0",
+    "version": "2.52.1",
     "package": "update/codex.zip",
-    "sha256": "96a98412ed7099fba7a1f102a9a8aaddb3a346434f0650e14b4439bd7d46473b",
+    "sha256": "d395ca76d3c2c36befa426fa6b8989496229d1089f396a70e39ff399132fc521",
     "backup": {
       "version": "2.51.0",
       "package": "backup/codex.zip",
