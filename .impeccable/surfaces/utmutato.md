@@ -1,7 +1,7 @@
 ---
 version: 1
 slug: "utmutato"
-primary_target: "utmutato"
+primary_target: "https://izeltlab.hu/utmutato/"
 related_targets: []
 ---
 
@@ -14,7 +14,7 @@ Constraint: Dan fills every entry himself in wp-admin (title, number, photo, tex
 
 ## Direction contract
 
-Status: decision round. Dan asked for three interactive mocks; he picks one in the thread (the published mocks replace the local decision page, which he cannot open).
+Status: BUILT and live (Dan picked B, the notebook; shipped in theme 3.55.0, reworked through 3.69.0 into the scrolling index-card pile). The decision round below is history; the live page and DESIGN.md are the authority now.
 THESIS: the guide is the Codex's companion book: numbered entries like a Pokédex, read in a calm paper column; refuses the generic blog article list.
 OWN-WORLD: shop palette (teal #1F8A8A, teal-dark #14605F, strip #164F4E, ink #17302E, mint ground #E9F1EC, paper #fff, sage #DCE8E0, line #9FC3B8, LED yellow #F4D35E, level colours lv1-lv5), Plex Mono labels/titles, Plex Sans reading text, ink outline + 4px press shadow on controls, "#001" entry numbers, 5-segment power bars.
 STORY: reader sees what the guide holds, opens an entry, reads comfortably, moves to the next one, sees what is still coming.
