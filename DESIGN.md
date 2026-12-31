@@ -140,7 +140,7 @@ Paper panels with Line borders; the shipping "ticket" (ÚTRA KELNEK / NÁLAD LES
 Paper fields, 1 px Line border, 6 px radius, ink text, teal focus outline 2 px with 2 px offset.
 
 ### Codex card (signature)
-Handheld device in the group colour: LED dots, number + name + level gauge row, Latin name, photo screen (album with pills bottom right; moving photo plays first, Codex 2.61.0), trait icons, power bars, "Érdekesség" quote, "Leírás" button that flips to the description page.
+Handheld device in the group colour: LED dots, number + name + level gauge row, Latin name, photo screen (album with pills bottom right; moving photo plays first, Codex 2.61.0; its own photo always wears faint TV lines, and only while it plays a pixel play arrow blinks and the first pill fills up in blocks, Codex 2.65.0), trait icons, power bars, "Érdekesség" quote, "Leírás" button that flips to the description page.
 
 ## Do's and Don'ts
 
