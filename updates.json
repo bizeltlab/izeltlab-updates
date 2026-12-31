@@ -1,8 +1,8 @@
 {
   "theme": {
-    "version": "3.112.1",
+    "version": "3.113.0",
     "package": "update/izeltlab-theme.zip",
-    "sha256": "7d13afc5b23c372a621c1be507443a6e8dfe62f73badb85c2caebf8e31a29e27",
+    "sha256": "61796e607069c5f160b06444c618cbcbdc078474fbba747f98c0eb3fc9f90546",
     "backup": {
       "version": "3.111.0",
       "package": "backup/izeltlab-theme.zip",
@@ -10,9 +10,9 @@
     }
   },
   "codex": {
-    "version": "2.59.0",
+    "version": "2.60.0",
     "package": "update/codex.zip",
-    "sha256": "c41ab622f58f52f804586e32bdf377b287072683b3d2557e1e758798d6cad979",
+    "sha256": "c9504519de3092229f02c728aef56fd48397e6af99911a59bdaeb7dbcd87714c",
     "backup": {
       "version": "2.57.0",
       "package": "backup/codex.zip",
