@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-31T12:50:00Z",
+  "title": "Design System: Ízeltláb",
+  "extensions": {
+    "colorMeta": {
+      "teal": { "role": "primary", "displayName": "Shop Teal" },
+      "led-yellow": { "role": "secondary", "displayName": "LED Yellow" },
+      "ink": { "role": "neutral", "displayName": "Ink" },
+      "mint-ground": { "role": "neutral", "displayName": "Mint Ground" }
+    },
+    "typographyMeta": {
+      "label": { "displayName": "Mono label", "purpose": "Uppercase labels, numbers, card titles, logo." },
+      "body": { "displayName": "Sans body", "purpose": "All reading text, prices and buttons." }
+    },
+    "shadows": [
+      { "name": "press", "value": "0 0.25rem 0 #17302E", "purpose": "Handheld-style controls; moves down 2px on press." }
+    ],
+    "motion": [
+      { "name": "moving-photo", "value": "167ms per still, forward and back, 3 rounds", "purpose": "Codex card's moving photo; the card's own float waits meanwhile." },
+      { "name": "card-float", "value": "Rest and shine: 12s round, 8deg turn, 4deg pitch, float 8", "purpose": "Phone card movement (one keyframe animation)." }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "600px" },
+      { "name": "pc", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Buy button",
+      "kind": "button",
+      "refersTo": "button-buy",
+      "description": "Kosárba vele!: the one yellow action in the buy box.",
+      "html": "<button class=\"ds-buy\">Kosárba vele!</button>",
+      "css": ".ds-buy{background:#F4D35E;color:#17302E;border:2px solid #17302E;border-radius:8px;padding:12px 24px;font:700 18px/1.2 system-ui,sans-serif;box-shadow:0 .25rem 0 #17302E}.ds-buy:active{transform:translateY(2px);box-shadow:none}"
+    },
+    {
+      "name": "Dashed pill",
+      "kind": "button",
+      "refersTo": "button-dashed",
+      "description": "Editor window: add / open a tool.",
+      "html": "<button class=\"ds-dash\">Mozgóképek</button>",
+      "css": ".ds-dash{background:none;border:2px dashed #9FC3B8;border-radius:99px;padding:6px 14px;font:700 13px/1.4 system-ui,sans-serif;color:#14605F}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Retro Handheld",
+    "overview": "Every species is a collectible handheld Codex card floating over a calm mint shop; playfulness lives in details and Hungarian wording.",
+    "keyCharacteristics": ["Codex card as the only 3D object", "Teal + LED yellow on mint", "Mono labels, sans reading text", "Press-shadow controls", "First paint final, zero jumps"],
+    "rules": [
+      { "name": "The Level Rule", "body": "The five level colours mean difficulty only.", "section": "colors" },
+      { "name": "One Motion", "body": "One motion at a time, and it stops; reduced motion shows everything still.", "section": "elevation" }
+    ],
+    "dos": ["Keep the first paint final", "Write playful, slightly archaic Hungarian without loan words"],
+    "donts": ["No glows or gradient text", "No two animations on one property of the card", "No placeholder text or invented care values"]
+  }
+}
