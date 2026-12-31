@@ -109,7 +109,7 @@ components:
 ## Layout
 
 - Product page: the Codex card left (phone: on top) with the buy box and "Tedd mellé!" beside it; on phones a pull-up drawer holds the buy box under the card, with one closed height for every product.
-- Shop lists: tiles in a grid with a filter column on PC, a toolbar row on phones.
+- Shop lists: tiles in a grid with a filter column on PC, a toolbar row on phones. An animal tile has two name lines: the Hungarian name and the English one; the Latin name is on the Codex card (a tile shows it only when there is no English name).
 - Swipe left/right moves between species without a page load; edge arrows on PC.
 - Editors get one floating "Beállítások" window (parts: Stock, Price and packs, Page, More), English labels.
 
@@ -140,7 +140,7 @@ Paper panels with Line borders; the shipping "ticket" (ÚTRA KELNEK / NÁLAD LES
 Paper fields, 1 px Line border, 6 px radius, ink text, teal focus outline 2 px with 2 px offset.
 
 ### Codex card (signature)
-Handheld device in the group colour: LED dots, number + name + level gauge row, Latin name, photo screen (album with pills bottom right; moving photo plays first, Codex 2.61.0; its own photo always wears faint TV lines, and only while it plays a pixel play arrow blinks and the first pill fills up in blocks, Codex 2.65.0; standing still it wears steady pixel pause bars in the same corner, and that corner sign is a button that stops and plays it, Codex 2.66.0; right after the gif the card makes one slow turn with the glass flashing across, on computers too, and the mouse takes the card over from wherever it is, Codex 2.67.0), trait icons, power bars, "Érdekesség" quote, "Leírás" button that flips to the description page.
+Handheld device in the group colour: LED dots, number + name + level gauge row, Latin name, photo screen (album with pills bottom right; moving photo plays first, Codex 2.61.0; its own photo always wears faint TV lines, and only while it plays a pixel play arrow blinks and the first pill fills up in blocks, Codex 2.65.0; standing still it wears steady pixel pause bars in the same corner, and that corner sign is a button that stops and plays it, Codex 2.66.0; right after the gif the card makes one slow turn with the glass flashing across, on computers too, and the mouse takes the card over from wherever it is, Codex 2.67.0; on the product page it turns once per animal and then only floats, and not at all when the visitor was already busy with the card, Codex 2.68.0), trait icons, power bars, "Érdekesség" quote, "Leírás" button that flips to the description page.
 
 ## Do's and Don'ts
 
