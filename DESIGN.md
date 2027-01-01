@@ -24,7 +24,16 @@ colors:
   level-3-pastel: "#B4DDA4"
   level-4-pastel: "#F5E09E"
   level-5-pastel: "#F4ACA6"
-  danger: "#B3261E"
+  error: "#B3261E"
+  error-bg: "#FBE3E3"
+  ok: "#1D7A46"
+  deep: "#0D3B3A"
+  soft: "#35504D"
+  faint: "#5B6B68"
+  yellow-soft: "#FFF4CC"
+  mist: "#DFE8E4"
+  line-soft: "#D5E4DC"
+  foam: "#EAF4F1"
 typography:
   label:
     fontFamily: "Izeltlab Mono, Courier New, monospace"
@@ -43,10 +52,13 @@ typography:
     fontSize: "max(13px, .8125rem)"
     fontWeight: 600
 rounded:
+  xs: "4px"
   sm: "6px"
   md: "8px"
+  control: "10px"
+  box: "12px"
   lg: "14px"
-  pill: "99px"
+  pill: "999px"
 spacing:
   xs: "4px"
   sm: "8px"
@@ -56,7 +68,7 @@ components:
   button-buy:
     backgroundColor: "{colors.led-yellow}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.md}"
+    rounded: "{rounded.control}"
   button-primary:
     backgroundColor: "{colors.teal}"
     textColor: "{colors.paper}"
@@ -76,7 +88,7 @@ components:
   input:
     backgroundColor: "{colors.paper}"
     textColor: "{colors.ink}"
-    rounded: "{rounded.sm}"
+    rounded: "{rounded.control}"
 ---
 
 # Design System: Ízeltláb
@@ -94,9 +106,14 @@ components:
 - **LED yellow** (#F4D35E): the one warm accent: "Kosárba vele!", the lit photo pill, badges like "Utolsó 1 db". Never a background for long text.
 
 ### Neutral
-- **Ink** (#17302E) for text and outlines, **Muted** (#4E6663) for help lines, **Mint ground** (#E9F1EC) for the page, **Paper** (#F6FAF7) and **Panel** (#DDEFE3) for boxes, **Line** (#9FC3B8) for borders and dashed separators.
+- **Ink** (#17302E) for text and outlines, **Muted** (#4E6663) for help lines, **Mint ground** (#E9F1EC) for the page, **Paper** (#F6FAF7) and **Panel** (#DDEFE3) for boxes, **Line** (#9FC3B8) for borders and dashed separators. **Soft** (#35504D) for secondary text, **Faint** (#5B6B68) for the quietest, **Deep** (#0D3B3A) for the teal parts' dark edges, **Mist**, **Line-soft** and **Foam** for quiet grounds.
+
+### Meaning
+- **Error** (#B3261E on #FBE3E3), **OK** (#1D7A46), **Yellow-soft** (#FFF4CC) for a hint's ground.
 
 ### Named Rules
+- **The Name Rule (theme 3.126.0):** every colour above is a CSS name (`--izl-error`, `--izl-soft` …) at the top of style.css. Use the name, never the number. `build/style-check.js` stops a build with a hand-typed colour that has a name, a new colour, a line a later one overwrites, or a misspelt name.
+- **The Frame Rule (Codex 2.73.0):** the teal card's frame is #1D8282, 6% darker than Teal, so its white label reads at 4.6:1.
 - **The Level Rule:** the five level colours (blue, teal, green, gold, red) mean difficulty and nothing else: gauge, pills, power bars, filter. Pastel versions for chips.
 - **Group colours** (each card's device colour, e.g. purple for spiders) belong to the Codex card and its header buttons only.
 
@@ -104,6 +121,8 @@ components:
 
 - **Izeltlab Mono** (self-hosted IBM Plex Mono subset): labels, titles, numbers ("#014", "ÚTRA KELNEK"), uppercase with tracking, and the logo. It is the handheld's printed lettering.
 - **Izeltlab Sans** (self-hosted IBM Plex Sans): all reading text, prices, buttons.
+- Page titles are one kind everywhere (lists, search, 404, Kosár, Pénztár): mono 700 on the yellow marker, 30 px on phones, 2.5rem on a computer.
+- Text sizes have names: `--izl-fs-12` to `--izl-fs-20` (the number is the size on a phone; an s, xs or f marks another lower limit on small computer screens). Big titles that fit themselves to the window keep their own formula.
 - No text below 12 px; small text uses max(13px, .8125rem). Prices use tabular figures.
 
 ## Layout
@@ -121,7 +140,7 @@ components:
 
 ## Shapes
 
-Pills (99px) for buttons, chips and filter tags; 8 px for small boxes and photos; 14 px for panels; the card keeps its device corners. Dashed lines (Line colour) separate parts of a box like a ticket stub.
+Corners have names, `--izl-r-4`, `-6`, `-8`, `-10`, `-12`, `-14`, `-pill`: 10 px for buttons and fields, 12 px for sheets and tiles, 8 px for small boxes and photos, 6 px for tick boxes, 14 px for panels, pills for chips and filter tags; the card keeps its device corners. Dashed lines (Line colour) separate parts of a box like a ticket stub.
 
 ## Components
 
@@ -137,7 +156,7 @@ Level pills in the pastel level colours with mono uppercase text; tag chips with
 Paper panels with Line borders; the shipping "ticket" (ÚTRA KELNEK / NÁLAD LESZNEK) with a notch and dashed tear line.
 
 ### Inputs / Fields
-Paper fields, 1 px Line border, 6 px radius, ink text, teal focus outline 2 px with 2 px offset.
+White fields, 2 px Ink border, 10 px radius (`--izl-r-10`), ink text, teal focus outline 3 px with 2 px offset. Tick boxes and round buttons are the shop's own everywhere: 2 px Ink, white ground, Teal dark when picked (white tick, or a dot).
 
 ### Codex card (signature)
 Handheld device in the group colour: LED dots, number + name + level gauge row, Latin name, photo screen (album with pills bottom right; moving photo plays first, Codex 2.61.0; its own photo always wears faint TV lines, and only while it plays a pixel play arrow blinks and the first pill fills up in blocks, Codex 2.65.0; standing still it wears steady pixel pause bars in the same corner, and that corner sign is a button that stops and plays it, Codex 2.66.0; right after the gif the card makes one slow turn with the glass flashing across, on computers too, and the mouse takes the card over from wherever it is, Codex 2.67.0; on the product page it turns once per animal and then only floats, and not at all when the visitor was already busy with the card, Codex 2.68.0), trait icons, power bars, "Érdekesség" quote, "Leírás" button that flips to the description page.
