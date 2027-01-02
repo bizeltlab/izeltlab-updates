@@ -1,14 +1,14 @@
 {
   "theme": {
-    "version": "3.128.0",
+    "version": "3.129.0",
     "package": "update/izeltlab-theme.zip",
-    "sha256": "f1edeed22f03c14398970e27e9d03645f422072b56abc7b9d01eaa8f2971f3d1",
+    "sha256": "e2bdb234b4e3ec89e22fcc625dba68180fa5eec58451d4bd20057312429a2f7d",
     "backup": {
-      "version": "3.127.0",
+      "version": "3.128.0",
       "package": "backup/izeltlab-theme.zip",
-      "sha256": "32d13d8b6053472f0c6cbba35bb708f216e6009efabfa3c006491b3a71503f29"
+      "sha256": "f1edeed22f03c14398970e27e9d03645f422072b56abc7b9d01eaa8f2971f3d1"
     },
-    "release": 4
+    "release": 5
   },
   "codex": {
     "version": "2.74.0",
@@ -22,14 +22,14 @@
     }
   },
   "bolt": {
-    "version": "1.47.0",
+    "version": "1.48.0",
     "package": "update/izeltlab-bolt.zip",
-    "sha256": "bcfdc1f95be9c98f7a5267bba161c57a40b872746f21d55e6de96ed3700b179e",
-    "release": 4,
+    "sha256": "c3b8e0a65232c0b179156f8cbae58fd22ff8bb1b495df99dc23eabc5e864e8ae",
+    "release": 5,
     "backup": {
-      "version": "1.46.0",
+      "version": "1.47.0",
       "package": "backup/izeltlab-bolt.zip",
-      "sha256": "5b9e9b8013be77ef943a27487f67e43b54b4b18541db612813491b34b423174d"
+      "sha256": "bcfdc1f95be9c98f7a5267bba161c57a40b872746f21d55e6de96ed3700b179e"
     }
   }
 }
